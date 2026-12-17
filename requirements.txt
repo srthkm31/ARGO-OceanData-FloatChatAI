@@ -1,0 +1,27 @@
+pandas
+numpy
+pyarrow
+
+# PostgreSQL
+sqlalchemy
+psycopg2-binary
+python-dotenv
+
+pypdf
+
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-huggingface
+pinecone-text
+pinecone
+langchain-pinecone
+langchain-tavily
+
+sentence-transformers
+
+rank-bm25
+
+# Utilities
+jupyter

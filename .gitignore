@@ -1,0 +1,42 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+floatchat_venv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets and raw data
+data/
+datasets/
+*.csv
+*.nc
+*.netcdf
+*.zip
+
+# Model files and caches
+models/
+model_cache/
+.cache/
+*.pt
+*.pth
+*.onnx
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
